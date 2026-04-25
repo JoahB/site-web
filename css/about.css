@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;    
+    background-image: url("./image/INDEXback.jpg");
+    *background-color: #a8e6c3;
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center; /* Centers the background image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+}
+
+.fade-in {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+/* State when elements should be visible */
+.fade-in.visible {
+    opacity: 1;
+}
+
+header {
+    *background: #343;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    *background: #fbf;
+    list-style: none;
+    margin-left: 5px;
+}
+
+nav ul li a {
+    *background: #fff;
+    color: #fff;
+    text-decoration: none;
+}
